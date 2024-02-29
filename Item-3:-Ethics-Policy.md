@@ -1,2 +1,2 @@
-# Core Items
-# Board
+# A. Core Items
+# B. Board
