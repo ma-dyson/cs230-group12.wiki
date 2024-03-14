@@ -17,6 +17,25 @@ At VisionTech, our purpose is to create immersive experiences and revolutionize 
 
 ##  C. Strategy with Ethical Impacts AND Ethical Safeguards
 ### C.1 : OKRs
+1. Complete a design within 6 months
+2. Obtain 10,000 pre-orders
+3. Increase the number of accessibility features by 40% within the next four years
+4. Maintain a 100% compliance rating with data protection regulations within the next five years
+
 ### C.2: Metrics
+1. Achieve 90% positive feedback from testing
+2. Achieve a 15% market share within the three years of launch
+3. Features implemented and user feedback
+4. Compliance audit results, resolve non-compliance incidents
+
 ### C.3: Ethical Impact(s)/Issue(s)
+1. Address any safety concerns, ensuring the product fits properly and does not cause any risk to users physically.
+2. Properly market and represent the features and capabilities to avoid misleading potential customers.
+3. Implementing comprehensive accessibility features without compromising the user experience or introducing biases
+4. Gathering and managing user data for AR functionalities can cause risks such as data breaches and potentially infringe on user privacy rights
+
 ### C.4: Ethical Safeguards
+1. Ensure a diverse group of users in testing to identify and address any potential safety issues.
+2. Implement a review system to ensure that marketing meets ethical standards.
+3. Conduct accessibility testing with a variety of user groups and adhere to industry standards and guidelines
+4. Transparent communication of privacy policies, obtaining user consent for data collection, and conducting regular compliance audits.
