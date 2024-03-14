@@ -1,6 +1,8 @@
 #  A. Company Name
+> VISIONTECH
 #  B. Long-Term Vision Statement
 ## > 1. Goals
+> 
 ## > 2. Idea Origination
 ## > 3. Purposes/Values/Mission
 ## > 4. Key Questions
