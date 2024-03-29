@@ -1,5 +1,5 @@
 ##  A. Company Name
-**VISIONTECH**
+**VisionTech**
 ##  B. Long-Term Vision Statement
 ### 1. Goals
 Technology companies are stepping into the new era of spatial computing. The primary goal of our innovative AR/VR headset is to establish an immersive experience and seamlessly blend virtual content with reality using spatial computing. Our objective is to integrate the physical world with our spatial computing device, providing users with a more immersive gaming experience and enabling the headset to communicate real-world observations through situational awareness features. Our spatial computing technology delivers real-time situational awareness, enhancing safety and efficiency in complex operational environments. Committed to creating an accessible, comfortable, and affordable product for everyone worldwide, we aim to cultivate a world of creativity and entertainment for all.
