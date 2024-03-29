@@ -52,7 +52,7 @@ At VisionTech, our purpose is to create immersive experiences and revolutionize 
 (Ethical Safeguards) Ensure a diverse group of users in testing to identify and address any potential safety issues. This inclusive approach enables us to gather diverse perspectives and insights, ensuring that the headset meets the needs and requirements of a wide range of users.
  
 ## C2
-(Objective) Our objective is to obtain 10,000 pre-orders, Securing this number of pre-orders will provide us with valuable insights into consumer preferences and feedback for future upgrades. 
+(Objective) Our objective is to obtain 10,000 pre-orders, Securing this number of pre-orders from product launches will provide us with valuable insights into consumer preferences and feedback for future releases. 
 
 (Metrics) To achieve this goal we will do an online and store launch to establish a 10% market share. Achieving a large number of pre-orders within this time will give an insight into the effectiveness of the product and associate the company with a spatial computing presence for future products.
 
