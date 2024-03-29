@@ -41,7 +41,7 @@ At VisionTech, our purpose is to create immersive experiences and revolutionize 
 4. Transparent communication of privacy policies, obtaining user consent for data collection and conducting regular compliance audits.
 
 
-#EDIT:
+# EDIT:
 ## C1
 (Objective) Complete a design within 6 months, we will implement a structured timeline of clear milestones. By breaking down the design process into manageable tasks and obtaining resources efficiently, to minimize delays. 
 
