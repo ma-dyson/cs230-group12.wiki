@@ -42,7 +42,7 @@ At VisionTech, our purpose is to create immersive experiences and revolutionize 
 
 
 # EDIT:
-## C1
+## C.1
 (Objective) Complete a design within 6 months, we will implement a structured timeline of clear milestones. By breaking down the design process into manageable tasks and obtaining resources efficiently, to minimize delays. 
 
 (Metrics) Achieve 90% positive feedback from the prototype model through surveys on an unbiased group that has worn the product. We will closely monitor the feedback gathered from prototype models. 
@@ -51,7 +51,7 @@ At VisionTech, our purpose is to create immersive experiences and revolutionize 
 
 (Ethical Safeguards) Ensure a diverse group of users in testing to identify and address any potential safety issues. This inclusive approach enables us to gather diverse perspectives and insights, ensuring that the headset meets the needs and requirements of a wide range of users.
  
-## C2
+## C.2
 (Objective) Our objective is to obtain 10,000 pre-orders, Securing this number of pre-orders from product launches will provide us with valuable insights into consumer preferences and feedback for future releases. 
 
 (Metrics) To achieve this goal we will do an online and store launch to establish a 10% market share. Achieving a large number of pre-orders within this time will give an insight into the effectiveness of the product and associate the company with a spatial computing presence for future products.
@@ -60,7 +60,7 @@ At VisionTech, our purpose is to create immersive experiences and revolutionize 
 
 (Ethical Safeguards)  Implement a review system to ensure that marketing meets ethical standards. This ethical safeguard will involve establishing guidelines to assess the ethical integrity of our marketing efforts conducted online through videos or surveys of individuals who attended a presentation.
 
-## C3
+## C.3
 (Objective) Maintain a 100% compliance rating with data protection regulations within the next five years. This will ensure that our practices consistently meet high standards when it comes to privacy and data security.
 
 (Metrics) To measure our progress towards this objective, we will track compliance audit results, assess our commitment to data protection regulations, and promptly address any non-compliance incidents that arise.
