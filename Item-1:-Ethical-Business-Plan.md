@@ -45,7 +45,7 @@ Our purpose is to establish a spatial computing device and revolutionize the way
 ## C.1
 (Objective) Complete a design within 6 months, we will implement a structured timeline of clear milestones. By breaking down the design process into manageable tasks and obtaining resources efficiently, to minimize delays. 
 
-(Metrics) Achieve 90% positive feedback from the prototype model through surveys on an unbiased group of 1000 that has worn the product. We will closely monitor the feedback gathered from prototype models. 
+(Metrics) Achieve 90% positive feedback from the prototype model through surveys on an unbiased sample of 1000 people who have worn the product. We will closely monitor the feedback gathered from prototype models. 
 
 (Ethical Impacts/Issues) Address any safety concerns, ensuring the product fits properly and does not cause any physical risk to users. A poorly designed headset can lead to discomfort, fatigue, or even injury during prolonged usage, undermining user experience and satisfaction. 
 
