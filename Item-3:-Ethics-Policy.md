@@ -12,7 +12,7 @@ Bio: Time Cook is the CEO of Apple, which is one of the world's leading tech com
 
 Why do we choose them?
 
-Tim Cook’s leadership experience at Apple, which is deeply involved in spatial computing through Apple’s Vision Pro makes him a valuable addition to the board. Additionally, Cook's advocacy for privacy and user data protection goes well with our emphasis on core items in spatial computing.
+Tim Cook’s leadership experience at Apple, which is deeply involved in spatial computing through Apple’s Vision Pro makes him a valuable addition to the board. Additionally, Cook's advocacy for privacy and user data protection goes well with our core items in spatial computing which makes him a suitable option for the business idea.
 
 ###  Mark Zuckerberg
 Bio: Mark Zuckerberg was the CEO of Facebook which is now Meta in 2004. Facebook has grown into one of the largest and most influential technology companies globally, expanding its reach through new additions such as the Oculus Rift VR headset.
