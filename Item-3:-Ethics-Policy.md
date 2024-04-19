@@ -4,7 +4,7 @@ Meaning: This policy item highlights the company's commitment to protecting the 
 ###  Content Integrity and Safety:
 Meaning: This policy item highlights the importance of ensuring that all content presented through our spatial computing headset is safe and respectful. It involves implementing content moderation mechanisms to prevent the distribution of inappropriate or objectionable content, such as violence, and hate speech, and providing users with tools to report and address any content-related concerns.
 ###  Advertising and Marketing:
-Meaning: This policy item outlines guidelines for ethical advertising and marketing practices related to our spatial computing headset product. It includes refraining from deceptive, manipulative, or misleading advertising tactics, accurately representing the capabilities and limitations of VR/AR technology, and avoiding targeting vulnerable or underage audiences with inappropriate or harmful content.
+Meaning: This policy item outlines guidelines for ethical advertising and marketing practices related to our spatial computing headset product. It includes refraining from deceptive, manipulative, or misleading advertising tactics, accurately representing the capabilities and limitations of VR/AR technology, and avoiding targeting a specific group of people. We want to ensure that our marketing efforts are for everyone.
 
 ## B. Board
 ###  Tim Cook
