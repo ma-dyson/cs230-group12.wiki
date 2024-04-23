@@ -40,7 +40,6 @@ Diversity in testing ensures that products are evaluated from multiple perspecti
 Ethical breaches undermine customer trust, making it difficult to maintain existing customers and attract new ones. Customers are increasingly conscious of ethical considerations and are more likely to select companies with a strong ethical record.
 
 ## C. Summary
-Empowerment
 1. Innovation
 2. Collaborative
 4. Inclusivity
